@@ -19,13 +19,16 @@ permalink: /
     <!-- Items -->
     <div class="carousel-inner" markdown="0">
     <div class="item active">
-            <img class="center-block" src="{{ site.url }}{{ site.baseurl }}/images/misc/CasPopArt_CMYK.png" width="500" alt="Slide 1" />
+            <img class="center-block" src="{{ site.url }}{{ site.baseurl }}/images/misc/CasPopArt_CMYK.png" width="500" alt="Slide 0" />
     </div>
     <div class="item">
-            <img class="center-block" src="{{ site.url }}{{ site.baseurl }}/images/news/20231116_labphoto.jpg" width="700" alt="Slide 2" />
+            <img class="center-block" src="{{ site.url }}{{ site.baseurl }}/images/news/20231116_labphoto.jpg" width="700" alt="Slide 1" />
     </div>
     <div class="item">
             <img class="center-block" src="{{ site.url }}{{ site.baseurl }}/images/news/2023_11_28_christmas_lunch.jpg" width="700" alt="Slide 2" />
+    </div>    
+     <div class="item">
+            <img class="center-block" src="{{ site.url }}{{ site.baseurl }}/images/news/20261223_AWChristmasparty.jpeg" width="700" alt="Slide 3" />
     </div>    
 
   <a class="left carousel-control" href="#carousel" role="button" data-slide="prev">
